@@ -1,0 +1,1 @@
+Godzilla R6 heavy walk KeyframeSequence. See the XML source and import instructions in this repository.
