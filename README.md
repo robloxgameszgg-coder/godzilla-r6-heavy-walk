@@ -4,9 +4,9 @@ A looping, 2-second **Roblox KeyframeSequence** for a standard R6 character rig.
 
 ## Files
 
-- `Godzilla_R6_Heavy_Walk.rbxmx` — XML Roblox model source containing a named `KeyframeSequence` (included in this repository).
-- `Godzilla_R6_Heavy_Walk.rbxm` — native binary Roblox model containing the same sequence (the ready-to-import binary is provided separately with this delivery).
-- `build_animation.py` — reproducible generator for the sequence and its pose data.
+- `Godzilla_R6_Heavy_Walk.rbxm` — native binary Roblox model containing the named `KeyframeSequence` (the ready-to-import binary is provided separately with this delivery).
+- `Godzilla_R6_Heavy_Walk.rbxmx` — XML source/round-trip companion in the local output bundle.
+- `build_animation.py` — reproducible generator, published in the GitHub repository.
 
 ## Animation
 
